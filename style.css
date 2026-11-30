@@ -1,7 +1,17 @@
-/* Kafe Hörnet: färger och typsnitt */
+/* bas */
 
 * {
   box-sizing: border-box;
+  font-family: system-ui, Helvetica, Arial;
+  line-height: 1.6;
+  font-style: normal;
+  color: #2b2118;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
 }
 
 img {
@@ -9,19 +19,14 @@ img {
   height: auto;
 }
 
-body {
-  font-family: system-ui, Helvetica, Arial, sans-serif;
-  line-height: 1, 6;
-  color: #2b2118;
-  background-color: #fbf7f2;
+ul {
+  list-style: none;
+  padding-left: 0;
 }
 
-main {
-  max-width: 1100px;
-  margin: 0 auto;
-  
-  a {
-  color: #b5502b;
+nav ul {
+  display: flex;
+  gap: 16px;
 }
 
 .button {
@@ -33,6 +38,53 @@ main {
   border: 0;
   border-radius: 8px;
 }
+
+/* BODY */
+
+body {
+  background-color: #fbf7f2;
+  align-items: center;
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 1rem;
+  border-bottom: 1px solid #e2d6c8;
+}
+
+header a {
+  text-decoration: none;
+}
+
+header a:hover {
+  text-decoration: underline;
+  text-decoration-color: #b5502b;
+  text-underline-offset: 0.4rem;
+}
+
+.logo {
+  font-size: 32px;
+  font-family: Georgia, serif;
+}
+
+/* MAIN */
+
+main {
+  margin: auto;
+  max-width: 1100px;
+}
+
+main a {
+  color: #b5502b;
+}
+
 .cardparent {
   display: flex;
 }
@@ -49,4 +101,37 @@ main {
 
 .menyn li {
   display: block;
+  min-width: 0;
+}
+
+.menyn img {
+  display: block;
+}
+
+.pris {
+  font-size: larger;
+  color: #b5502b;
+  font-weight: bold;
+}
+
+/* footer */
+
+footer {
+  background-color: #f1e8dc;
+  color: #2b2118;
+  padding: 2rem 1rem;
+}
+
+.footer_section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer_class {
+  flex: 1 1 200px;
+  min-width: 200px;
 }

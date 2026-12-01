@@ -51,6 +51,9 @@ body {
 
 header {
   display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
   justify-content: space-between;
   align-items: center;
   max-width: 1100px;
@@ -74,6 +77,24 @@ header a:hover {
   font-family: Georgia, serif;
 }
 
+.menu-button {
+  padding: 8px 16px;
+  font-size: 1rem;
+  color: #2b2118;
+  background-color: #ffffff;
+  border: 0;
+  border-radius: 4px;
+}
+
+nav {
+  display: none;
+  width: 100%;
+}
+
+.open {
+  display: block;
+}
+
 /* MAIN */
 
 main {
@@ -85,8 +106,12 @@ main a {
   color: #b5502b;
 }
 
-.cardparent {
+.card-row,
+.menyn,
+.footer_section {
   display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .card {
@@ -94,8 +119,6 @@ main a {
 }
 
 .menyn {
-  display: flex;
-  flex-direction: row;
   gap: 12px;
 }
 
@@ -120,6 +143,9 @@ footer {
   background-color: #f1e8dc;
   color: #2b2118;
   padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .footer_section {
@@ -134,4 +160,35 @@ footer {
 .footer_class {
   flex: 1 1 200px;
   min-width: 200px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 700px) {
+  .card-row,
+  footer,
+  .menyn,
+  .footer_section {
+    flex-direction: row;
+  }
+
+  header {
+    flex-direction: row;
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  nav {
+    display: block;
+    width: auto;
+  }
+
+  nav a {
+    display: inline-block;
+  }
 }

@@ -2,15 +2,23 @@
 <html lang="sv">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Meny</title>
-    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet" href="style.css" />
   </head>
-  <header>
-    <p>Kafé Hörnet</p>
-    <p><a href="index.html">Start</a></p>
-    <p><a href="menu.html">Meny</a></p>
-    <p><a href="booking.html" class="button">Boka bord</a></p>
-  </header>
+  <body>
+    <header>
+      <div class="logo">Kafé Hörnet</div>
+      <button class="menu-button" aria-expanded="false">Meny</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="menu.html">Meny</a></li>
+          <li><a href="booking.html">Boka bord</a></li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
   <body>
     <h1>Meny</h1>
     <p>
@@ -52,5 +60,34 @@
       </li>
       <li>Dagens paj – Fråga i disken. – 119 kr</li>
     </ul>
+    <footer>
+      <section class="footer-section">
+        <div class="footer-class">
+          <h2>Hitta hit</h2>
+          <ul>
+            <li>Hörngatan 12, 118 65 Stockholm.</li>
+            <li>Två minuter från Mariatorgets tunnelbana.</li>
+          </ul>
+        </div>
+        <div class="footer-class">
+          <h2>Öppettider</h2>
+          <ul>
+            <li>Måndag–fredag 07.30–18.00</li>
+            <li>Lördag–söndag 09.00–17.00</li>
+          </ul>
+        </div>
+        <div class="footer-class">
+          <h2>Kontakt</h2>
+          <ul>
+            <li>
+              <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
+            </li>
+            <li>08-123 456 78</li>
+          </ul>
+        </div>
+      </section>
+      <p class="copyright">© Kafé Hörnet 2026</p>
+    </footer>
+    <script src="script.js"></script>
   </body>
 </html>

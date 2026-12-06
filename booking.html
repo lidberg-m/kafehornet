@@ -2,18 +2,23 @@
 <html lang="sv">
   <head>
     <meta charset="utf-8" />
-    <title>Boka bord</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meny</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
       <div class="logo">Kafé Hörnet</div>
+      <button class="menu-button" aria-expanded="false">Meny</button>
       <nav>
-        <a href="index.html">Start</a>
-        <a href="menu.html">Meny</a>
-        <a href="booking.html">Boka bord</a>
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="menu.html">Meny</a></li>
+          <li><a href="booking.html">Boka bord</a></li>
+        </ul>
       </nav>
     </header>
+    <hr />
     <h1>Boka bord</h1>
     <p>
       Fyll i formuläret så bekräftar vi via e-post inom en timme under öppettid.
@@ -50,5 +55,34 @@
       <li>Vi har barnstolar och plats för barnvagn.</li>
       <li>Hundar är välkomna på uteserveringen.</li>
     </ul>
+    <footer>
+      <section class="footer-section">
+        <div class="footer-class">
+          <h2>Hitta hit</h2>
+          <ul>
+            <li>Hörngatan 12, 118 65 Stockholm.</li>
+            <li>Två minuter från Mariatorgets tunnelbana.</li>
+          </ul>
+        </div>
+        <div class="footer-class">
+          <h2>Öppettider</h2>
+          <ul>
+            <li>Måndag–fredag 07.30–18.00</li>
+            <li>Lördag–söndag 09.00–17.00</li>
+          </ul>
+        </div>
+        <div class="footer-class">
+          <h2>Kontakt</h2>
+          <ul>
+            <li>
+              <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
+            </li>
+            <li>08-123 456 78</li>
+          </ul>
+        </div>
+      </section>
+      <p class="copyright">© Kafé Hörnet 2026</p>
+    </footer>
+    <script src="script.js"></script>
   </body>
 </html>

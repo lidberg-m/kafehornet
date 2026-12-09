@@ -169,7 +169,7 @@ main a {
   padding-right: 1rem;
 }
 
-.pris {
+.price {
   font-size: larger;
   color: #b5502b;
   font-weight: bold;
@@ -182,13 +182,12 @@ main a {
 
 .vegan {
   display: inline-block;
-  padding: 4px 18px;
+  padding: 1px 8px;
   color: #ffffff;
-  text-decoration: none;
-  font-size: smaller;
+  font-size: small;
   background-color: #5e7f5a;
-  border: 0;
-  border-radius: 80px;
+  margin: 0;
+  border-radius: 12px;
 }
 
 .open-now {
@@ -288,6 +287,38 @@ textarea {
 
 label {
   font-weight: bold;
+}
+
+/* Menu */
+
+.menu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1e8dc;
+  padding: 8px 0;
+}
+
+.menu-left {
+  flex: 1;
+}
+
+.menu-choice {
+  display: flex;
+  gap: 10px;
+}
+
+.menu-choice p {
+  margin: 0;
+}
+
+.description {
+  color: #7b6f63;
+  margin: 4px 0 0 0;
+}
+
+.menu-end {
+  margin-bottom: 100px;
 }
 
 @media (min-width: 700px) {

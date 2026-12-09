@@ -74,7 +74,7 @@ header a:hover {
 
 hr {
   margin-top: 0;
-  margin-bottom: 70px;
+  margin-bottom: 10px;
   border: none;
   height: 1px;
   background-color: #f1e8dc;
@@ -347,6 +347,10 @@ label {
   header {
     flex-direction: row;
     margin: auto;
+  }
+
+  hr {
+    margin-bottom: 70px;
   }
 
   .menu-button {

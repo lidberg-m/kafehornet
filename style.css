@@ -154,7 +154,7 @@ main a {
   background: #fff;
   border: 1px solid #f1e8dc;
   border-radius: 12px;
-  padding-bottom: 12px;
+  padding-bottom: 40px;
   overflow: hidden;
 }
 
@@ -163,8 +163,14 @@ main a {
   overflow: hidden;
 }
 
-.menyn li h3,
+.menyn li h3 {
+  margin: 1rem 0 0.25rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
 .menyn li p {
+  margin: 0 0 0.25rem;
   padding-left: 1rem;
   padding-right: 1rem;
 }
